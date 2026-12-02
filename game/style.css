@@ -1,0 +1,37 @@
+/* Firefly Freight — page chrome around the canvas. The game itself is all
+   drawn on the canvas; this only centres it on a dark page. */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #070a1c;
+  font-family: system-ui, sans-serif;
+}
+
+#stage {
+  text-align: center;
+  padding: 12px;
+}
+
+#game {
+  width: min(96vw, 1152px);
+  height: auto;
+  border: 3px solid #ffd166;
+  border-radius: 10px;
+  box-shadow: 0 18px 60px rgba(0, 0, 0, 0.6);
+  background: #0b1030;
+}
+
+#hint {
+  color: #9fb4dd;
+  font-size: 14px;
+  margin: 10px auto 0;
+  max-width: 900px;
+}
